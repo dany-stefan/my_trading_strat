@@ -5,13 +5,13 @@
 
 | Metric | Value |
 |---|---|
-| SPY Price | $732.44 |
-| RSI SMA(7) | 44.87 |
+| SPY Price | $739.65 |
+| RSI SMA(7) | 45.92 |
 | Cash Pool | $330.00 |
 | Threshold | 45 |
-| Rainy Today? | Yes |
+| Rainy Today? | No |
 
-*Last Updated: 2026-11-17 18:12:59 EST*
+*Last Updated: 2026-12-03 12:35:48 EST*
 
 ---
 
