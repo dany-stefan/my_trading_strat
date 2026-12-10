@@ -14,7 +14,7 @@ SOURCE 2 (TradingView via Alpha Vantage API):
 • SMA(7): Calculated locally from API RSI values
 
 VERIFICATION STATUS: Comparing local calculations vs Alpha Vantage API
-Last Updated: 2026-12-10 12:59:27 AM EST | Trigger: Bi-weekly Email Workflow (Auto)
+Last Updated: 2026-12-10 07:18:26 AM EST | Trigger: Daily RSI Workflow (Auto)
 Period: 2025 only (future dates will be auto-added by workflow)
 
 ═══════════════════════════════════════════════════════════════════════════
@@ -25,7 +25,7 @@ NOV 2025:
 
 Date            Local-RSI  Local-SMA  TV-RSI   TV-SMA   Match    Rainy?   Note
 ───────────────────────────────────────────────────────────────────────────────────────────────
-2026-12-09        43.95      46.17    43.95    46.17   ✅       NO       
+2026-12-09        43.95      46.17    43.95    46.17   ✅       NO      
 2026-12-08        43.73      46.61    43.73    46.61   ✅       NO      
 2026-12-07        41.97      46.80    41.97    46.80   ✅       NO      
 2026-12-04        44.76      46.49    44.76    46.49   ✅       NO      
